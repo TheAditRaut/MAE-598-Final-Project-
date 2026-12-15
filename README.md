@@ -466,3 +466,4 @@ The following limitations remain:
 **Project:** Adaptive Division of Labor in a Two-Stage Robotarium Relay Transportation Swarm  
 **Implementation:** MATLAB and Georgia Tech Robotarium
 
+Youtube Video: https://youtu.be/ILIz_-yTmIk
